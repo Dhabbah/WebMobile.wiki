@@ -26,7 +26,7 @@ $ npm install bootstrap --save
 $ npm install bootstrap --save
 $ npm install jquery popper.js --save
  ```
-- Finally, I add them to the ***angular.json*** file.
+- Finally, I added them to the ***angular.json*** file.
  ```sh
  "styles": [
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
@@ -39,11 +39,17 @@ $ npm install jquery popper.js --save
  ```
 
 ## Task 1
-![image1]()
-![image1]()
+### This is how it looks before adding items.
+![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP5/Documentation/Task1-1.JPG)
+### After adding three items, this how it looks like.
+![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP5/Documentation/Task1-2.JPG)
+### After removing the second item from the list, it looks like this.
+![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP5/Documentation/Task1-3.JPG)
 ## Task 2
-![image1]()
-![image1]()
+### This is how it looks before doing the operation.
+![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP5/Documentation/Task2-1.JPG)
+### showing the result of the operation.
+![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP5/Documentation/Task2-2.JPG)
 
 
 
