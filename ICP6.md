@@ -15,7 +15,7 @@ Create an application in Angular which displays recipes ***(Hint: Use EDAMAM API
 - If possible, combine both the APIs in a single application.
 
 # Implementation
-- I have combined both the APIs in a single application
+- I have combined both the APIs in one application
 ## Task
 ![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/ICP6/Documentation/input.JPG)
 ### Here is how it looks after getting the data from the json file.
