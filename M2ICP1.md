@@ -23,13 +23,15 @@ First, I enabled the internet permission in AndroidManifest.xml using the below 
 ```
 ![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/M2ICP1/Documentation/4.PNG)
 
+Then I have created two activities. One is for the login screen, and the other one is for the welcome screen.
+
 ### Here is the activity for login
 ![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/M2ICP1/Documentation/1.PNG)
 
 ### Here is how it looks if the username or the password is wrong.
 ![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/M2ICP1/Documentation/2.PNG)
 
-### After the login is successful, it is going to navigate to the welcome screen as below.
+### After you log in successfully, it is going to navigate to the welcome screen as below.
 ![image1](https://raw.githubusercontent.com/Dhabbah/WebMobile/master/M2ICP1/Documentation/3.PNG)
 
 
