@@ -83,9 +83,9 @@ In this project, I created a new button and write this method.
         });
 ```
 
-Once the logout is successful, it will go the login activity.
+Once the logout is successful, it will go to the login activity.
 
-![image1](https://github.com/Dhabbah/WebMobile/blob/master/M2ICP5/Documentation/Task2-1.PNG)
+![image1](https://github.com/Dhabbah/WebMobile/blob/master/M2ICP5/Documentation/Task2-3.PNG)
 
 # Conclusion
 That concludes my implementation for ICP 5 in Module 2.  I successfully met all the requirements, and I will continue to learn about Android application development.
