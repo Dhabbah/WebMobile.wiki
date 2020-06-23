@@ -1,9 +1,3 @@
-# Students Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP was focused on how Angular works, such as creating components, dealing with NgModules, and event and two-way data binding.
 
