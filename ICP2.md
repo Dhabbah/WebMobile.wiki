@@ -1,9 +1,3 @@
-# Students Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP shows some basic usages of HTML and CSS.
 
