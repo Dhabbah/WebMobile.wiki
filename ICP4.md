@@ -1,8 +1,4 @@
-# Students Information
 
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This ICP was focused on how javascript and jquery work as well as how to deal with RESTful API in order to get some information.
