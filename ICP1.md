@@ -1,9 +1,3 @@
-# Students Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
-
 # Introduction
 This ICP is about how to use GitHub and push files from the local system to GitHub using GitHub Desktop.
 
