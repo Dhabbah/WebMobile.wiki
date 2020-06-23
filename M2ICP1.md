@@ -1,8 +1,4 @@
-# Students Information
 
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This ICP was focused on how to develop an android application using the android studio. 
