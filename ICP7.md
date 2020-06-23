@@ -1,8 +1,3 @@
-# Students Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This ICP was focused on how the MEAN stack (MongoDB, Express, Angular, and Nodejs) works, which is a web development solution wholly based on full-stack JavaScript. 
