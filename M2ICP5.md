@@ -1,8 +1,3 @@
-# Students Information
-
-| Name | Class ID | Email |
-| :------: | :------: | :------: |
-| Khalid Dhabbah| 12 | kmdk2t@mail.umkc.edu |
 
 # Introduction
 This ICP was focused on how to use SQLite, History, Data Types, CRUD operations, Address Book, Firebase authentication and Database.
